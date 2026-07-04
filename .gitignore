@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
+
+logs/*
+!logs/.gitkeep
+
+data/*
+!data/.gitkeep
+
+config/airflow.cfg
+config/webserver_config.py
